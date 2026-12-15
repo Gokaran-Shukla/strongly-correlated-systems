@@ -1,0 +1,114 @@
+site_name: Strongly Correlated Systems — from second quantisation to research
+site_description: A complete course on strongly correlated electrons with derivations, quizzes, solved problems, runnable labs and research projects, using kagome and other 2D/3D materials as test beds.
+site_author: Gokaran Shukla
+site_url: https://gokaran-shukla.github.io/strongly-correlated-systems/
+repo_url: https://github.com/Gokaran-Shukla/strongly-correlated-systems
+repo_name: Gokaran-Shukla/strongly-correlated-systems
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - def_list
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Start here:
+      - How to use this course: start/how-to-use.md
+      - Setup and running the labs: start/setup.md
+      - Course map: start/course-map.md
+  - "I · Foundations":
+      - 1 Second quantisation: chapters/ch01-second-quantisation.md
+      - 2 Lattices and test beds: chapters/ch02-lattices-test-beds.md
+      - 3 Green's functions: chapters/ch03-greens-functions.md
+      - 4 Linear response: chapters/ch04-linear-response.md
+      - 5 Fermi liquids: chapters/ch05-fermi-liquid.md
+  - "II · Models":
+      - 6 Hubbard model: chapters/ch06-hubbard-model.md
+      - 7 Strong coupling: chapters/ch07-strong-coupling.md
+      - 8 Anderson and Kondo: chapters/ch08-anderson-kondo.md
+      - 9 Mean-field theory: chapters/ch09-mean-field.md
+  - "III · Methods":
+      - 10 Exact diagonalisation: chapters/ch10-exact-diagonalisation.md
+      - 11 Quantum Monte Carlo: chapters/ch11-quantum-monte-carlo.md
+      - 12 DMRG and tensor networks: chapters/ch12-dmrg-tensor-networks.md
+      - 13 Slave particles and RISB: chapters/ch13-slave-particles.md
+      - 14 DMFT: chapters/ch14-dmft.md
+      - 15 Beyond DMFT: chapters/ch15-beyond-dmft.md
+      - 16 Ab initio downfolding: chapters/ch16-ab-initio-downfolding.md
+  - "IV · Instabilities":
+      - 17 RPA and instabilities: chapters/ch17-rpa-instabilities.md
+      - 18 Functional RG: chapters/ch18-functional-rg.md
+      - 19 Density waves: chapters/ch19-density-waves.md
+      - 20 Unconventional SC: chapters/ch20-unconventional-sc.md
+      - 21 Nematic and intertwined: chapters/ch21-nematic-intertwined.md
+  - "V · Magnetism":
+      - 22 Quantum magnetism: chapters/ch22-quantum-magnetism.md
+      - 23 Frustration: chapters/ch23-frustration.md
+      - 24 Spin liquids: chapters/ch24-spin-liquids.md
+  - "VI · Materials":
+      - 25 Mott physics: chapters/ch25-mott-physics.md
+      - 26 Hund's metals: chapters/ch26-hunds-metals.md
+      - 27 Heavy fermions: chapters/ch27-heavy-fermions.md
+      - 28 Cuprates and nickelates: chapters/ch28-cuprates-nickelates.md
+      - 29 Kagome metals: chapters/ch29-kagome-metals.md
+      - 30 Moiré flat bands: chapters/ch30-moire-flat-bands.md
+      - 31 Topology and correlations: chapters/ch31-topology-correlations.md
+  - "VII · Probes":
+      - 32 Spectroscopy: chapters/ch32-spectroscopy.md
+      - 33 Transport and strange metals: chapters/ch33-transport-strange-metals.md
+  - "VIII · Research":
+      - 34 Research frontiers: chapters/ch34-research-frontiers.md
+  - Appendices:
+      - A Math toolbox: appendices/a-math-toolbox.md
+      - B Symmetry and group theory: appendices/b-symmetry.md
+      - C scslib reference: appendices/c-scslib.md
+      - D Notation and units: appendices/d-notation.md
+      - E Reading list: appendices/e-reading-list.md
