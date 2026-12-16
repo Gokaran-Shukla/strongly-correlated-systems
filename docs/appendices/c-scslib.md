@@ -1,5 +1,7 @@
 # Appendix C — The `scslib` reference
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/c-scslib/](https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/c-scslib/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 `scslib` is the small library shared by the labs. It lives in `code/scslib/` and is deliberately short and readable: every function is a few dozen lines that you can check against the chapters. Labs import it with
 
 ```python

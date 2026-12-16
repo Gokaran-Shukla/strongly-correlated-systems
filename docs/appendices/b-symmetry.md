@@ -1,5 +1,7 @@
 # Appendix B — Symmetry and group theory for the test beds
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/b-symmetry/](https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/b-symmetry/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 Group theory answers three questions that recur in every chapter: which states must be degenerate, which matrix elements must vanish, and into which symmetry classes an order parameter (a density wave, a bond order, a superconducting gap) can fall. This appendix gives the tools, the character tables for the point groups of the course's test beds, the decomposition of kagome site and bond orders, pairing-symmetry tables, and the basics of time reversal and spin–orbit coupling.
 
 !!! warning "Conventions differ between tables"

@@ -1,5 +1,7 @@
 # Chapter 24 — Quantum spin liquids
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch24-spin-liquids/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch24-spin-liquids/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - State what a quantum spin liquid is (and is not) in terms of long-range entanglement, fractionalised excitations and emergent gauge fields, and use the Lieb-Schultz-Mattis-Oshikawa-Hastings theorem to decide when a featureless gapped state is forbidden.
     - Build parton constructions (Abrikosov fermions, Schwinger bosons), derive the bond identities that turn the Heisenberg model into a mean-field problem, and identify the SU(2) gauge redundancy that produces Z$_2$, U(1) and SU(2) spin liquids; understand the idea of the projective symmetry group.

@@ -1,5 +1,7 @@
 # Chapter 11 — Quantum Monte Carlo and the sign problem
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch11-quantum-monte-carlo/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch11-quantum-monte-carlo/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Set up Markov-chain Monte Carlo correctly (detailed balance, ergodicity, autocorrelations) and estimate honest error bars by binning and jackknife.
     - Map a quantum lattice model to a classical sampling problem by the path integral, world lines and the stochastic series expansion (SSE).

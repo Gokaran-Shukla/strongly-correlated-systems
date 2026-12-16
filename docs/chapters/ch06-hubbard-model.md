@@ -1,5 +1,7 @@
 # Chapter 06 — The Hubbard model: limits, symmetries and exact results
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch06-hubbard-model/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch06-hubbard-model/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive the Hubbard model from the Coulomb interaction written in a Wannier basis, and say precisely which integrals are dropped and why.
     - Attach realistic numbers ($t$, $U$, $U/W$) to cuprates, vanadates, organics, kagome metals and moiré flat bands.

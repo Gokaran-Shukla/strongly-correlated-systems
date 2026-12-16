@@ -1,5 +1,7 @@
 # Chapter 18 — The functional renormalisation group
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch18-functional-rg/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch18-functional-rg/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive the two exact functional flow equations, Polchinski's (for the Wilsonian effective interaction) and Wetterich's (for the one-particle-irreducible effective action), and see why fermionic fRG almost always uses the second.
     - Expand the Wetterich equation in vertices, truncate it at one loop, and write the flow of the antisymmetrised four-point vertex and its SU(2)-reduced form explicitly, with every sign fixed.

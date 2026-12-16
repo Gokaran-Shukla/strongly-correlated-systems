@@ -1,5 +1,7 @@
 # Chapter 05 — Fermi-liquid theory and its breakdown
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch05-fermi-liquid/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch05-fermi-liquid/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Formulate Landau's theory of quasiparticles and derive the effective mass, compressibility, spin susceptibility, Wilson ratio and Kadowaki-Woods relation from the Landau parameters.
     - Derive, from phase space alone, the Fermi-liquid decay rate $\propto\omega^2 + (\pi T)^2$, and explain why a $T^2$ resistivity needs umklapp (or interband) scattering.

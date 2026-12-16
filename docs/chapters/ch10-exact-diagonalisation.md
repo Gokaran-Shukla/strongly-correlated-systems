@@ -1,5 +1,7 @@
 # Chapter 10 — Exact diagonalisation and Lanczos methods
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch10-exact-diagonalisation/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch10-exact-diagonalisation/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Build and index many-body bases with bit operations, combinatorial ranking and Lin tables, for spins and for fermions with correct Jordan-Wigner signs.
     - Use every conserved quantity you can find (particle number, $S^z$, spin inversion, translations, point groups) and derive the momentum-block Hamiltonian $H(k)$ including the fermionic sign of a translation.

@@ -1,5 +1,7 @@
 # Chapter 28 — Cuprates and nickelates
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch28-cuprates-nickelates/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch28-cuprates-nickelates/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Build the three-band (Emery) model of the CuO$_2$ plane from orbital symmetry, fix every sign by a gauge transformation, and solve its one-hole band structure analytically.
     - Derive the Zhang-Rice singlet (ZRS): its binding energy to second order, its separation from the triplet, the non-orthogonality of plaquette orbitals, and why the low-energy physics reduces to a one-band $t$-$t'$-$t''$-$U$ or $t$-$J$ model.

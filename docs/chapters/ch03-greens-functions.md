@@ -1,5 +1,7 @@
 # Chapter 03 — Green's functions, spectral functions and the Matsubara formalism
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch03-greens-functions/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch03-greens-functions/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Define the retarded, advanced, time-ordered and imaginary-time one-particle Green's functions, and derive their Lehmann representations at zero and finite temperature from scratch.
     - Read a spectral function: positivity, the sum rule, the first and second moments for the Hubbard model, and what ARPES and STM measure.

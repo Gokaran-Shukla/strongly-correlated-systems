@@ -1,5 +1,7 @@
 # Chapter 04 — Linear response, Kubo formulas and susceptibilities
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch04-linear-response/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch04-linear-response/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive the Kubo formula for any observable and prove the analytic properties of retarded correlation functions (causality, Kramers-Kronig, spectral positivity).
     - Prove the fluctuation-dissipation theorem and use it to connect calculated susceptibilities to neutron, RIXS and optical experiments.

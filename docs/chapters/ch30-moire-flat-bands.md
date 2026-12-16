@@ -1,5 +1,7 @@
 # Chapter 30 — Moiré flat bands
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch30-moire-flat-bands/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch30-moire-flat-bands/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Build the moiré superlattice of twisted bilayer graphene (TBG) from the twist angle: moiré length, moiré Brillouin zone, number of atoms and carrier density per moiré cell.
     - Derive the Bistritzer-MacDonald (BM) continuum model from a two-centre interlayer hopping, and reduce it to a single dimensionless coupling $\alpha = w/(\hbar v k_\theta)$.

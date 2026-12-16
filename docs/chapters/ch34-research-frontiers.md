@@ -1,5 +1,7 @@
 # Chapter 34 — Research frontiers and how to publish correlated-electron work
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch34-research-frontiers/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch34-research-frontiers/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Navigate a map of the main open problems in correlated electrons (kagome metals, the Hubbard model, strange metals, spin liquids, flat bands and moiré systems, Hund's metals, nickelates, correlated altermagnets, correlated orbital and spin transport, machine learning for many-body physics and for downfolding) and say, for each, what a computational physicist can contribute.
     - Choose a research problem with a sharp, checkable deliverable, using explicit criteria rather than taste alone.

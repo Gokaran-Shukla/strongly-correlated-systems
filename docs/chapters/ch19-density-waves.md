@@ -1,5 +1,7 @@
 # Chapter 19 — Charge and spin density waves, bond order and loop currents
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch19-density-waves/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch19-density-waves/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive the Peierls instability of a half-filled chain from scratch: the $\delta^2\ln(1/\delta)$ electronic energy gain, the self-consistent dimerisation and the weak-coupling gap $\Delta = (8t/e)\,e^{-1/(2\lambda)}$.
     - Compute the Lindhard function at $2k_F$, explain the Kohn anomaly as an RPA phonon self-energy, and say when nesting is (and is not) the mechanism of a real CDW.

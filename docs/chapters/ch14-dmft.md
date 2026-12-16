@@ -1,5 +1,7 @@
 # Chapter 14 — Dynamical mean-field theory
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch14-dmft/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch14-dmft/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive why the self-energy becomes local in infinite dimensions (Metzner-Vollhardt scaling) and how a lattice problem maps onto a self-consistent quantum impurity problem (the cavity construction).
     - Write the DMFT equations for any lattice DOS, including the closed form on the Bethe lattice and the kagome DOS with its flat band.

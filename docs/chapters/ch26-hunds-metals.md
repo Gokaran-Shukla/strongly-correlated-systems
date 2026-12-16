@@ -1,5 +1,7 @@
 # Chapter 26 — Hund's metals
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch26-hunds-metals/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch26-hunds-metals/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive the Kanamori Hamiltonian (intra-orbital $U$, inter-orbital $U'$, Hund's exchange $J$, spin flip and pair hopping) from the general two-body Coulomb operator, and prove the rotational-invariance condition $U' = U - 2J$.
     - Rewrite it in terms of $N$, $\mathbf{S}^2$ and $\mathbf{L}^2$, read off Hund's first two rules, and compute atomic multiplets of $e_g$ and $t_{2g}$ shells.

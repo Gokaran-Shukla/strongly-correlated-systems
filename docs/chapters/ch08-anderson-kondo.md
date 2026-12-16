@@ -1,5 +1,7 @@
 # Chapter 08 — The Anderson impurity model and the Kondo effect
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch08-anderson-kondo/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch08-anderson-kondo/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Write down the single-impurity Anderson model, derive its hybridisation function and solve the resonant level ($U = 0$) and atomic ($V = 0$) limits exactly, including the Friedel sum rule.
     - Derive Anderson's Hartree-Fock criterion for local-moment formation, $U\rho_d(0) = 1$, and explain why the resulting "phase transition" is an artefact.

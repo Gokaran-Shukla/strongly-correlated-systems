@@ -1,5 +1,7 @@
 # Chapter 07 — Strong-coupling expansions: Heisenberg, t-J and ring exchange
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch07-strong-coupling/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch07-strong-coupling/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive the Schrieffer-Wolff transformation for a degenerate low-energy manifold, to second order in full and with the structure of the fourth order, and know how to transform operators as well as the Hamiltonian.
     - Obtain the Heisenberg model with $J = 4t^2/U$ and the $t$-$J$ model *including* the three-site (correlated-hopping) terms, and decide when the three-site terms matter.

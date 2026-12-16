@@ -1,5 +1,7 @@
 # Chapter 33 — Transport, strange metals and Planckian dissipation
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch33-transport-strange-metals/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch33-transport-strange-metals/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive Drude and Boltzmann transport in the relaxation-time approximation, compute the conductivity of a kagome band, and see where the quasiparticle picture must fail: the Mott-Ioffe-Regel limit.
     - Separate the temperature laws of resistivity ($T^2$, $T^5$, $T$) by their microscopic origin, and state carefully what "Planckian dissipation" and "strange metal" mean and do not mean.

@@ -1,5 +1,7 @@
 # Chapter 29 — Kagome metals
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch29-kagome-metals/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch29-kagome-metals/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive the kagome band structure in closed form, locate its flat band, Dirac points and the two van Hove singularities, and prove which vHs is sublattice-pure (p-type) and which is sublattice-mixed (m-type).
     - Derive the **sublattice-interference** mechanism: why on-site $U$ cannot exploit van Hove nesting at a p-type vHs, why the m-type vHs inherits exactly one quarter of the $\log^2$ divergence, and why nearest-neighbour $V$ then favours bond order.

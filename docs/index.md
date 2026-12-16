@@ -2,6 +2,8 @@
 
 **From second quantisation to research-level many-body physics, with kagome metals and other 2D and 3D materials as test beds.**
 
+**Course website:** [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/) · **Source code:** [github.com/Gokaran-Shukla/strongly-correlated-systems](https://github.com/Gokaran-Shukla/strongly-correlated-systems)
+
 This is a complete course on strongly correlated electrons. It is written for a reader who knows band theory and some DFT and wants to reach the level where they can start and finish original research in many-body theory: choose a model, pick the right method, run it, check it, and write it up.
 
 <div class="grid cards" markdown>

@@ -1,5 +1,7 @@
 # Chapter 32 — Spectroscopy of correlated matter: ARPES, STM, optics, RIXS, neutrons
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch32-spectroscopy/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch32-spectroscopy/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     - Derive what each major probe measures — the one-particle spectral function $A(\mathbf k,\omega)$, the local density of states, the current-current correlator, the dynamical spin structure factor $S(\mathbf q,\omega)$, local fields and relaxation rates, and Fermi-surface areas — from linear response and Fermi's golden rule.
     - Extract self-energies from ARPES by momentum- and energy-distribution-curve analysis, and read kinks as electron-boson coupling, with Kramers-Kronig consistency.

@@ -1,5 +1,7 @@
 # Chapter 22 — Quantum magnetism and spin waves
 
+*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch22-quantum-magnetism/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch22-quantum-magnetism/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+
 !!! abstract "In this chapter"
     * Write down the Heisenberg model with anisotropies and Dzyaloshinskii-Moriya (DM) terms, and know which statements about it are exact (ferromagnetic ground state, one-magnon states, Lieb-Mattis, Mermin-Wagner).
     * Derive the Holstein-Primakoff and Schwinger-boson representations and linear spin-wave theory (LSWT) for ferromagnets and antiferromagnets, including the Bogoliubov transformation, the zero-point reduction of the ordered moment and the ground-state energy.
