@@ -1,6 +1,6 @@
 # Chapter 05 — Fermi-liquid theory and its breakdown
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch05-fermi-liquid/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch05-fermi-liquid/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Formulate Landau's theory of quasiparticles and derive the effective mass, compressibility, spin susceptibility, Wilson ratio and Kadowaki-Woods relation from the Landau parameters.

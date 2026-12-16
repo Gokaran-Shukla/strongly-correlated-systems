@@ -1,6 +1,6 @@
 # Appendix E — Annotated reading list
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/e-reading-list/](https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/e-reading-list/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 This list is deliberately selective: textbooks and classic reviews that have shaped the field and that a research scientist in correlated electrons is expected to know. Each entry says what it is good for. Research papers on specific materials are cited in the chapters; for current work, search arXiv (cond-mat.str-el, cond-mat.supr-con) and read the most recent reviews, because the field moves quickly.
 

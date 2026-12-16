@@ -1,6 +1,6 @@
 # Chapter 15 — Beyond DMFT: non-local correlations
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch15-beyond-dmft/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch15-beyond-dmft/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Identify precisely what single-site DMFT throws away: the momentum dependence of the self-energy, non-local two-particle vertices, critical fluctuations, non-local Coulomb interactions and non-local order parameters such as $d$-wave pairing.

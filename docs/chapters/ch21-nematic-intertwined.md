@@ -1,6 +1,6 @@
 # Chapter 21 — Nematicity and intertwined orders
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch21-nematic-intertwined/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch21-nematic-intertwined/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Define electronic nematic order as the breaking of a lattice rotation with translations intact, and classify it: an Ising ($\mathbb Z_2$) order parameter on the square lattice, and a two-component order parameter with a cubic invariant (three-state Potts, $\mathbb Z_3$) on hexagonal lattices.

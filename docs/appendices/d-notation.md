@@ -1,6 +1,6 @@
 # Appendix D — Notation, units and sign conventions
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/d-notation/](https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/d-notation/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 This appendix fixes the conventions used across the course and in `scslib`. Individual chapters state any deviation explicitly. When reading the literature, expect other choices: the most common sources of factor-of-two and sign errors are listed in Section D.8.
 

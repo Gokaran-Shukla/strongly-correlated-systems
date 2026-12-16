@@ -1,6 +1,6 @@
 # Chapter 23 — Geometric frustration: triangular, kagome, pyrochlore and Kitaev
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch23-frustration/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch23-frustration/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Measure frustration with the Curie-Weiss temperature and the frustration parameter $f = \vert\Theta_{CW}\vert/T_N$, and derive $\Theta_{CW}$ for any lattice.

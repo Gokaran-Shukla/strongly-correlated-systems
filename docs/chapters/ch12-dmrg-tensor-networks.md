@@ -1,6 +1,6 @@
 # Chapter 12 — DMRG and tensor networks
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch12-dmrg-tensor-networks/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch12-dmrg-tensor-networks/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Quantify entanglement with the Schmidt decomposition and entanglement entropies, and explain the area law and its logarithmic violations (Calabrese-Cardy).

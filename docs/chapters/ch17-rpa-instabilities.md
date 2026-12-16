@@ -1,6 +1,6 @@
 # Chapter 17 — RPA, nesting, van Hove singularities and Fermi-surface instabilities
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch17-rpa-instabilities/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch17-rpa-instabilities/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Derive the multi-orbital random-phase approximation (RPA) for spin and charge channels with full orbital indices, starting from time-dependent Hartree–Fock.

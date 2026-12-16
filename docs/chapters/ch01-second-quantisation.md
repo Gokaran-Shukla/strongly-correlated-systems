@@ -1,6 +1,6 @@
 # Chapter 01 — Second quantisation and many-body Hilbert spaces
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch01-second-quantisation/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch01-second-quantisation/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Build Fock space for bosons and fermions and derive the (anti)commutation relations from the action of the operators on occupation-number states.

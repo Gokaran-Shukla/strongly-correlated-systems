@@ -1,6 +1,6 @@
 # Chapter 20 — Unconventional superconductivity
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch20-unconventional-sc/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch20-unconventional-sc/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Rederive BCS theory with a general pairing interaction $V_{\mathbf k\mathbf k'}$, in both the Bogoliubov and the Gor'kov (Nambu Green's function) languages, and reduce it to the linearised gap equation — an eigenvalue problem on the Fermi surface whose largest eigenvalue sets $T_c$.

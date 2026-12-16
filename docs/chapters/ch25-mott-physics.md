@@ -1,6 +1,6 @@
 # Chapter 25 — Mott insulators and the Mott transition
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch25-mott-physics/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch25-mott-physics/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Classify insulators (band, Slater, Mott-Hubbard, charge-transfer) by which excitation sets the gap, and derive the Zaanen-Sawatzky-Allen (ZSA) gaps from atomic energies.

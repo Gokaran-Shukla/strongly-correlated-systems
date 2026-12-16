@@ -1,6 +1,6 @@
 # Chapter 02 — Tight binding, Wannier functions and the lattice test beds (kagome, Lieb, honeycomb, pyrochlore ...)
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch02-lattices-test-beds/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch02-lattices-test-beds/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Derive tight-binding Bloch Hamiltonians in the two Fourier gauges and say precisely which quantities depend on the gauge.

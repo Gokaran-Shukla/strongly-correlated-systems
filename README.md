@@ -2,7 +2,7 @@
 
 A complete course on strongly correlated electrons, from second quantisation to research level, with **kagome metals and other 2D and 3D materials as test beds**.
 
-**Course website:** [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 ## What is inside
 

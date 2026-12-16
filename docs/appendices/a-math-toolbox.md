@@ -1,6 +1,6 @@
 # Appendix A — Mathematical toolbox
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/a-math-toolbox/](https://gokaran-shukla.github.io/strongly-correlated-systems/appendices/a-math-toolbox/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 This appendix collects the mathematical tools used throughout the course, each with its conventions stated once and a short worked example. Units: $\hbar = k_B = 1$ unless stated. Equations are numbered (A.k).
 

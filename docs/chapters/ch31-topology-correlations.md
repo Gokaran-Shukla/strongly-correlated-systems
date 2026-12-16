@@ -1,6 +1,6 @@
 # Chapter 31 — Topology meets correlations
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch31-topology-correlations/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch31-topology-correlations/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Derive the Berry connection, Berry curvature and Chern number from the Kubo formula, and compute Chern and $\mathbb{Z}_2$ invariants of lattice models on a computer with the Fukui-Hatsugai-Suzuki (FHS) method.

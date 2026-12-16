@@ -1,6 +1,6 @@
 # Chapter 16 — From first principles to models: Wannier, cRPA, DFT+U and DFT+DMFT
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch16-ab-initio-downfolding/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch16-ab-initio-downfolding/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Explain precisely why Kohn–Sham DFT with local or semilocal functionals fails for partially filled, localised $d$ and $f$ shells, and what a low-energy lattice model is supposed to fix.

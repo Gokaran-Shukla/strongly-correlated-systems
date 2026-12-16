@@ -1,6 +1,6 @@
 # Chapter 13 — Slave bosons, slave rotors, Gutzwiller and RISB
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch13-slave-particles/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch13-slave-particles/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Derive the Gutzwiller approximation (GA) from the Gutzwiller wavefunction, including the hopping-reduction factor $q_\sigma$ for arbitrary filling, and obtain the Brinkman-Rice (BR) Mott transition with $U_c = 8\vert\bar\varepsilon\vert$ and $Z = 1-(U/U_c)^2$.

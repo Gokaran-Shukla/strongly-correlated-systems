@@ -1,6 +1,6 @@
 # Chapter 09 — Mean-field theory (Hartree-Fock, Stoner, Néel) and where it fails
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch09-mean-field/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch09-mean-field/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Derive the Hartree-Fock (HF) equations from the variational principle and decouple the Hubbard and extended-Hubbard interactions in **every** channel: Hartree (density, $S^z$), Fock (transverse spin, bond order, loop currents) and pairing.

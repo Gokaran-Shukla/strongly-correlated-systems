@@ -1,6 +1,6 @@
 # Chapter 27 — Heavy fermions and the Kondo lattice
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch27-heavy-fermions/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch27-heavy-fermions/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     - Formulate the periodic Anderson model (PAM) and derive the Kondo lattice model from it by a Schrieffer-Wolff transformation, $J_K = 8V^2/U_f$ at the symmetric point.

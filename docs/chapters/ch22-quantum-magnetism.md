@@ -1,6 +1,6 @@
 # Chapter 22 — Quantum magnetism and spin waves
 
-*Read this page online: [https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch22-quantum-magnetism/](https://gokaran-shukla.github.io/strongly-correlated-systems/chapters/ch22-quantum-magnetism/) · Course home: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)*
+Course website: [https://gokaran-shukla.github.io/strongly-correlated-systems/](https://gokaran-shukla.github.io/strongly-correlated-systems/)
 
 !!! abstract "In this chapter"
     * Write down the Heisenberg model with anisotropies and Dzyaloshinskii-Moriya (DM) terms, and know which statements about it are exact (ferromagnetic ground state, one-magnon states, Lieb-Mattis, Mermin-Wagner).
